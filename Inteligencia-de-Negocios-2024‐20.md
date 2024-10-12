@@ -1,2 +1,2 @@
-* [Etapa 1](/ISIS3301-P1/wiki/Etapa-1)
+* [Etapa 1](https://github.com/LeidyLozano/ISIS3301-P1/wiki/Etapa-1)
 * [Etapa 2]()
