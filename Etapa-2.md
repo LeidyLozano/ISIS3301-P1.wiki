@@ -6,7 +6,7 @@
 * Activar el entorno virtual ```.venv/Scripts/Activate.ps1```
 * Instalar requerimientos ```pip install -r requirements.txt```
 * (Opcional) instalar fastapi[standard] si hace falta ```pip install "fastapi[standard]"``` 
-* Ejecutar el main del API ```fastapi dev Lab1-API/main.py```
+* Ejecutar el main del API ````uvicorn main:app --reload````
 
 ## Para correr el front
 
