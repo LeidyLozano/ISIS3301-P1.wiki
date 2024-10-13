@@ -1,6 +1,6 @@
 ## Para correr el API
 
-* Pararse sobre la carpeta del FastAPI y abrir terminal.
+* Pararse sobre la carpeta del FastAPI y abrir terminal 
 * Crear un entorno virtual ```python -m venv .venv```
 * Activar el entorno virtual ```.venv/Scripts/Activate.ps1```
 * Instalar requerimientos ```pip install -r requirements.txt```
@@ -9,7 +9,7 @@
 
 ## Para correr el front
 
-* Pararse sobre la carpeta frontend y abrir terminal.
+* Pararse sobre la carpeta frontend y abrir terminal ```cd Etapa2/frontend```
 * Hacer npm install
 * Abrir el front en el editor del codigo (o en la misma consola) y usar npm start.
 * Se navega a través de los links del navbar.
