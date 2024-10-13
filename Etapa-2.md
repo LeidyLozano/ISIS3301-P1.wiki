@@ -9,6 +9,7 @@
 
 ## Para correr el front
 
+* Tener Node.js instalado
 * Pararse sobre la carpeta frontend y abrir terminal ```cd Etapa2/frontend```
 * Hacer npm install
 * Abrir el front en el editor del codigo (o en la misma consola) y usar npm start.
