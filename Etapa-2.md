@@ -1,6 +1,6 @@
 ## Para correr el API
 
-* Pararse sobre la carpeta del FastAPI y abrir terminal 
+* Pararse sobre la carpeta del FastAPI y abrir terminal ```cd Etapa2/FastAPI```
 * Crear un entorno virtual ```python -m venv .venv```
 * Activar el entorno virtual ```.venv/Scripts/Activate.ps1```
 * Instalar requerimientos ```pip install -r requirements.txt```
