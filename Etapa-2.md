@@ -1,11 +1,11 @@
 ## Para correr el API
 
 * Pararse sobre la carpeta del FastAPI y abrir terminal.
-* Crear un entorno virtual 'python -m venv .venv'
-* Activar el entorno virtual '.venv/Scripts/Activate.ps1'
-* Instalar requerimientos 'pip install -r requirements.txt'
-* (Opcional) instalar 'pip install "fastapi[standard]"' si hace falta
-* Ejecutar el main del API 'fastapi dev Lab1-API/main.py'
+* Crear un entorno virtual ```python -m venv .venv```
+* Activar el entorno virtual ```.venv/Scripts/Activate.ps1```
+* Instalar requerimientos ```pip install -r requirements.txt```
+* (Opcional) instalar ```pip install "fastapi[standard]"``` si hace falta
+* Ejecutar el main del API ```fastapi dev Lab1-API/main.py```
 
 ## Para correr el front
 
